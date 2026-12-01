@@ -15,3 +15,5 @@ The CSV sweeps effective bus capacitance and residual energy delivery after losi
 ## Before issuing files
 
 Obtain the BMS charge-enable envelope and vehicle connector/volume constraints. Complete pin-level schematic, component selection, floating supply and isolation scheme, hardware disconnect and trip circuit; simulate the actual compensated circuit. Then place and route parts, establish voltage/spacing rules for the actual environment, run ERC/DRC and review fabrication and assembly exports. Manufacture an engineering sample for emulator, thermal, transient, vibration and multi-channel tests before any production run. See the [verification record](../validation.md).
+
+![Proposed component placement for electrical review](placement-review.svg)

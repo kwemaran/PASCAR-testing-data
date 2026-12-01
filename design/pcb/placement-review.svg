@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title>PASCAR boost MPPT placement study</title><rect width="1200" height="675" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#151515">
+<text x="44" y="48" font-size="31" font-weight="700">PASCAR  /  Boost MPPT placement study</text>
+<text x="44" y="80" font-size="19" font-weight="400">One of six channels   ·   73-cell solar string   ·   72 V nominal battery   ·   Top view</text>
+<path d="M44 101 L1156 101" stroke="#555"/>
+<rect x="74" y="151" width="612" height="442" fill="#f3f3f3" stroke="#333"/>
+<circle cx="108" cy="185" r="10.88" fill="white" stroke="#222"/>
+<circle cx="108" cy="559" r="10.88" fill="white" stroke="#222"/>
+<circle cx="652" cy="185" r="10.88" fill="white" stroke="#222"/>
+<circle cx="652" cy="559" r="10.88" fill="white" stroke="#222"/>
+<path d="M74 131 L686 131" stroke="#555"/>
+<path d="M74 126 L74 136" stroke="#555"/>
+<path d="M686 126 L686 136" stroke="#555"/>
+<rect x="344" y="118" width="75" height="24" fill="white" stroke="white"/>
+<text x="352" y="137" font-size="17" font-weight="400">90 mm</text>
+<text transform="translate(53 400) rotate(-90)" font-size="17">65 mm</text>
+<text x="149" y="190" font-size="14" font-weight="700">POWER FLOW       PV INPUT   →   BOOST STAGE   →   DC BUS</text>
+<rect x="74" y="225" width="80" height="72" fill="#fff" stroke="#333"/>
+<text x="83" y="247" font-size="15" font-weight="700">PV inlet</text>
+<text x="83" y="265" font-size="15" font-weight="400">Key A</text>
+<rect x="161" y="216" width="123" height="91" fill="#fff" stroke="#333"/>
+<text x="170" y="238" font-size="15" font-weight="700">Protection</text>
+<text x="170" y="256" font-size="15" font-weight="400">Disconnect</text>
+<text x="170" y="274" font-size="15" font-weight="400">PV current</text>
+<rect x="291" y="216" width="106" height="91" fill="#fff" stroke="#333"/>
+<text x="300" y="238" font-size="15" font-weight="700">Input caps</text>
+<text x="300" y="256" font-size="15" font-weight="400">Inductor</text>
+<text x="300" y="274" font-size="15" font-weight="400">100 µH</text>
+<rect x="404" y="216" width="106" height="91" fill="#dedede" stroke="#333"/>
+<text x="413" y="238" font-size="15" font-weight="700">FET pair</text>
+<text x="413" y="256" font-size="15" font-weight="400">Output</text>
+<text x="413" y="274" font-size="15" font-weight="400">ceramics</text>
+<rect x="517" y="216" width="88" height="91" fill="#fff" stroke="#333"/>
+<text x="526" y="238" font-size="15" font-weight="700">Bus caps</text>
+<text x="526" y="256" font-size="15" font-weight="400">Current</text>
+<text x="526" y="274" font-size="15" font-weight="400">Isolation</text>
+<rect x="612" y="225" width="74" height="72" fill="#fff" stroke="#333"/>
+<text x="621" y="247" font-size="15" font-weight="700">Bus out</text>
+<text x="621" y="265" font-size="15" font-weight="400">Key B</text>
+<rect x="285" y="323" width="225" height="67" fill="#fff" stroke="#333"/>
+<text x="294" y="345" font-size="15" font-weight="700">LM5122 + gate drive</text>
+<text x="294" y="363" font-size="15" font-weight="400">Kelvin current sense</text>
+<rect x="517" y="323" width="142" height="67" fill="#fff" stroke="#333"/>
+<text x="526" y="345" font-size="15" font-weight="700">Hardware trip</text>
+<text x="526" y="363" font-size="15" font-weight="400">OVP + latch</text>
+<rect x="157" y="413" width="177" height="66" fill="#fff" stroke="#333"/>
+<text x="166" y="435" font-size="15" font-weight="700">V/I acquisition</text>
+<text x="166" y="453" font-size="15" font-weight="400">PV and bus branches</text>
+<rect x="349" y="413" width="161" height="66" fill="#fff" stroke="#333"/>
+<text x="358" y="435" font-size="15" font-weight="700">MPPT controller</text>
+<text x="358" y="453" font-size="15" font-weight="400">Local charge limits</text>
+<path d="M151 498 L574 498" stroke="#555"/>
+<text x="166" y="521" font-size="14" font-weight="400">Proposed telemetry isolation boundary</text>
+<rect x="345" y="538" width="177" height="55" fill="#fff" stroke="#333"/>
+<text x="354" y="560" font-size="15" font-weight="700">Isolated CAN</text>
+<text x="354" y="578" font-size="15" font-weight="400">To telemetry gateway</text>
+<text x="726" y="161" font-size="24" font-weight="700">Engineer review</text>
+<text x="726" y="202" font-size="18" font-weight="700">Power stage</text>
+<text x="726" y="227" font-size="16" font-weight="400">Can the FETs, output ceramics and gate driver</text>
+<text x="726" y="249" font-size="16" font-weight="400">fit closely enough to keep both loops short?</text>
+<text x="726" y="291" font-size="18" font-weight="700">Battery disconnect</text>
+<text x="726" y="316" font-size="16" font-weight="400">Where should the trip and clamp sit to absorb</text>
+<text x="726" y="338" font-size="16" font-weight="400">stored energy if the 84 V bus opens under load?</text>
+<text x="726" y="380" font-size="18" font-weight="700">Harness and enclosure</text>
+<text x="726" y="405" font-size="16" font-weight="400">Will keyed connectors, cable bends and strain</text>
+<text x="726" y="427" font-size="16" font-weight="400">relief fit with the cover on and all bolts installed?</text>
+<text x="726" y="469" font-size="18" font-weight="700">Cooling and isolation</text>
+<text x="726" y="494" font-size="16" font-weight="400">Where can heat reach the enclosure while the</text>
+<text x="726" y="516" font-size="16" font-weight="400">propulsion circuit stays isolated from the chassis?</text>
+<text x="726" y="563" font-size="17" font-weight="700">4 × Ø3.2 mm mounting holes</text>
+<text x="726" y="586" font-size="16" font-weight="400">80 × 55 mm centers  ·  5 mm edge offsets</text>
+<path d="M44 616 L1156 616" stroke="#555"/>
+<text x="44" y="648" font-size="17" font-weight="400">Outline and holes follow the mechanical study. Blocks reserve space only. Footprints, routing and clearances await review.</text>
+</g></svg>
