@@ -1,5 +1,7 @@
 # PASCAR testing data
 
+**Manufacturing status: hold.** [Stress-test results and remaining release gates](design/validation.md). Original repository materials are available under the [MIT License](LICENSE). Linked third-party documents retain their own terms.
+
 Design analysis for Palo Alto Solar Car and Racing’s proposed **438-cell Maxeon Gen III Me3 array** and **72 V nominal, 84 V full** battery. All plotted values are calculations or illustrative scenarios. This release contains **zero bench or race measurements**.
 
 **Recommendation:** preserve six accessible 73-cell sections before lamination and prototype one boost tracker. The same sections can later form two 219-cell strings for a two-buck comparison. Select the race architecture using delivered watt-hours, fault behavior, temperature, and reliability.

@@ -34,7 +34,13 @@ def currents(vin, bus, duty):
     return valley, peak, (q_on + q_off) / PERIOD, q_off / PERIOD
 
 
+class DiscontinuousCurrent(ValueError):
+    """The positive-current CCM assumption no longer applies."""
+
+
 def solve(vin, bus, amps):
+    if not all(math.isfinite(x) for x in (vin, bus, amps)) or not (0 < vin < bus and amps > 0):
+        raise ValueError("Expected positive input current and 0 < PV voltage < bus voltage")
     low, high = 0.0, 0.95
     for _ in range(55):
         duty = (low + high) / 2
@@ -43,7 +49,10 @@ def solve(vin, bus, amps):
         else:
             high = duty
     valley, peak, average, output = currents(vin, bus, duty)
-    assert valley > 0 and abs(average - amps) < 1e-6
+    if abs(average - amps) >= 1e-6:
+        raise ValueError("Requested current outside modeled duty range")
+    if valley <= 0:
+        raise DiscontinuousCurrent("Light-load operation requires a different conduction model")
     assert abs(interval(peak, vin - bus, R_OFF, PERIOD * (1-duty)) - valley) < 1e-8
     return duty, valley, peak, output
 
