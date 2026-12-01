@@ -57,3 +57,7 @@ The Me3 datasheet ranges used per cell are 0.616–0.626 V at maximum power, 0.7
 - [Maxeon Gen 3 cell datasheet, page 2](https://oceanplanetenergy.com/wp-content/uploads/2023/11/Maxeon_3_Solar_Cell_ds_en_a4_166_519452E-final.pdf)
 - [2027 Solar Car Challenge rules](https://www.solarcarchallenge.org/challenge/docs/rules2027.pdf), especially supplemental power, disconnects, and frame isolation in §§5.4–5.5. Confirm the floating-array arrangement with the cell supplier given the datasheet’s grounding guidance.
 - [Elmar race MPPT datasheet](https://www.elmar.solar/wp-content/uploads/2021/02/race2.pdf) for a commercial boost-tracker comparison.
+
+## Boost prototype design
+
+[Single-channel circuit architecture, controller comparison, component sizing and bring-up plan](design/README.md). Includes a third architecture worth testing: three boost trackers, each fed by two parallel 73-cell strings. Run `python3 design/boost_model.py` to regenerate the [18 operating points](data/boost-operating-points.csv) and [inductor waveform](charts/boost-cycle.svg).
