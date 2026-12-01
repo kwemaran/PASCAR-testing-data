@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" role="img">
+<title>Peak input power one tracker must handle</title><desc>Upper end of the Me3 bin at standard test conditions, using the largest string.</desc>
+<rect width="780" height="320" fill="white"/>
+<g fill="#171717" font-family="Arial, sans-serif" font-size="15">
+<text x="24" y="33" font-size="22" font-weight="bold">Peak input power one tracker must handle</text>
+<text x="24" y="60">Upper end of the Me3 bin at standard test conditions, using the largest string.</text>
+<text x="24" y="108">2 buck</text><rect x="140" y="91" width="462.61" height="22" fill="#444"/><text x="613.605294117647" y="108">827.8 W</text><text x="24" y="156">3 buck</text><rect x="140" y="139" width="308.40" height="22" fill="#444"/><text x="459.40352941176474" y="156">551.9 W</text><text x="24" y="204">6 boost</text><rect x="140" y="187" width="154.20" height="22" fill="#444"/><text x="305.2017647058824" y="204">275.9 W</text><text x="24" y="252">7 boost</text><rect x="140" y="235" width="133.08" height="22" fill="#444"/><text x="284.07823529411763" y="252">238.1 W</text><text x="140" y="299">0</text></g></svg>

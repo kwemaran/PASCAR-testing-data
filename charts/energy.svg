@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" role="img">
+<title>Energy delivered to the DC bus (kWh)</title><desc>Illustrative 8 kWh run. Converter efficiencies are assumptions. Auxiliary loads excluded.</desc>
+<rect width="780" height="320" fill="white"/>
+<g fill="#171717" font-family="Arial, sans-serif" font-size="15">
+<text x="24" y="33" font-size="22" font-weight="bold">Energy delivered to the DC bus (kWh)</text>
+<text x="24" y="60">Illustrative 8 kWh run. Converter efficiencies are assumptions. Auxiliary loads excluded.</text>
+<line x1="100" y1="255" x2="660" y2="255" stroke="#555" stroke-width="2"/><line x1="100" y1="93" x2="100" y2="255" stroke="#555" stroke-width="2"/><line x1="100" y1="211.39999999999998" x2="660" y2="211.39999999999998" stroke="#555" stroke-width="2" stroke-dasharray="6 5"/><line x1="100" y1="245.0" x2="660" y2="114.63200000000018" stroke="#555" stroke-width="2"/><text x="430" y="229.39999999999998">Two buck (98%)</text><text x="470" y="101">Six boost (97%)</text><text x="249.32989690721598" y="199.39999999999998">Break-even: +1.03%</text><text x="160" y="306">Extra panel energy recovered by six independent trackers (%)</text><text x="100" y="278">0</text><text x="240" y="278">1</text><text x="380" y="278">2</text><text x="520" y="278">3</text><text x="660" y="278">4</text><text x="48" y="249.0">7.76</text><text x="48" y="215.39999999999998">7.84</text><text x="48" y="181.79999999999995">7.92</text><text x="48" y="148.1999999999999">8.0</text><text x="48" y="114.59999999999988">8.08</text></g></svg>
