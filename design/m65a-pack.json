@@ -1,0 +1,13 @@
+{
+  "purpose": "Design analysis and battery-emulator tests only",
+  "cell_model": "Molicel INR-21700-M65A",
+  "series_groups": 20,
+  "parallel_cells_per_group": 11,
+  "cell_nominal_V": 3.6,
+  "cell_charge_V": 4.2,
+  "cell_typical_Ah": 6.5,
+  "bench_low_bus_V": 60,
+  "bms_charge_current_limit_A": null,
+  "bms_charge_voltage_limit_V": null,
+  "bms_minimum_charge_enabled_bus_V": null
+}

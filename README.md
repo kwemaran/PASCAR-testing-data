@@ -61,3 +61,5 @@ The Me3 datasheet ranges used per cell are 0.616–0.626 V at maximum power, 0.7
 ## Boost prototype design
 
 [Single-channel circuit architecture, controller comparison, component sizing and bring-up plan](design/README.md). Includes a third architecture worth testing: three boost trackers, each fed by two parallel 73-cell strings. Run `python3 design/boost_model.py` to regenerate the [18 operating points](data/boost-operating-points.csv) and [inductor waveform](charts/boost-cycle.svg).
+
+The [custom Molicel M65A configuration](design/README.md#custom-72-v-molicel-pack) uses the team's 20s11p pack. Its [solar-current estimates](data/m65a-solar-current.csv) distinguish power available at the shared bus from charge current accepted by the pack.

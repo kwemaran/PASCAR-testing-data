@@ -57,3 +57,13 @@ At 45 V in, 84 V out, and 6 A average input, the cycle model predicts **46.7% du
 2. Validate hardware trips, gate timing, soft-start and prebiased output with a current-limited source and battery emulator. Check for shoot-through and scope switch-node overshoot. Separate this work from first connection to the traction pack.
 3. Close and verify the PV-voltage loop on a PV emulator before enabling perturbations. Exercise startup, unplugging, shade, BMS inhibit, stale CAN and bus disconnect. Verify aggregate limits with two boards before scaling to six.
 4. Measure calibrated input, output and auxiliary energy, plus temperatures, across 10–100% load. Compare paired and independent strings on identical recorded PV curves. Make the final architecture decision on measured net Wh and fault behavior.
+
+## Custom 72 V Molicel pack
+
+The selected pack is 20 series groups of 11 parallel INR-21700-M65A cells. Its 220 cells give 71.5 Ah typical, 72.0 V nominal, 5.148 kWh nominal and an 84.0 V cell-derived upper ceiling. Charge termination must respect the highest individual series-group voltage. The team’s approved voltage setpoint needs margin for sensing error, imbalance and overshoot. [Manufacturer cell datasheet](https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-21700-M65A-80153-0.1_250805.pdf)
+
+[Pack profile](m65a-pack.json) drives the converter analysis. [Available solar current](../data/m65a-solar-current.csv) assumes six identical 73-cell strings at 3.78 W/cell and illustrative 97% conversion. This gives 22.31 A at 72 V, or about 2.03 A per cell with equal sharing and zero traction load. The 84 V row is a source-capability calculation; actual charging must taper or stop at the pack limit.
+
+The manufacturer lists 2.5 V/cell as the discharge endpoint. At 50 V pack voltage a 53.6 V open-circuit string can exceed the bus even at 25°C. The 60 V emulator point therefore cannot establish compatibility throughout the pack range. Confirm the lowest charge-enabled bus voltage against cold string open-circuit voltage and verify physical blocking of passive current before enabling a boost channel. Keep branches isolated if the bus is outside the qualified window.
+
+Leave charging inhibited until the pack builder confirms BMS voltage, current, temperature, and minimum charge-enabled bus settings. Enforce the lesser of the pack-approved current and live BMS charge-current limit across all six channels, accounting for any other charge source. Missing permission or limits mean zero charge authorization. The JSON nulls are unresolved design inputs. This model generates no hardware commands.

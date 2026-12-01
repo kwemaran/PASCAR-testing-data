@@ -1,10 +1,11 @@
 """Single-channel forced-CCM model with stiff input and output rails."""
+import json
 import math
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from analyze import chart, label, line, write_csv
+from analyze import POWER, chart, label, line, write_csv
 
 FREQUENCY = 150_000
 PERIOD = 1 / FREQUENCY
@@ -48,9 +49,24 @@ def solve(vin, bus, amps):
 
 
 def main():
+    pack = json.loads(Path(__file__).with_name("m65a-pack.json").read_text())
+    nominal = pack["series_groups"] * pack["cell_nominal_V"]
+    full = pack["series_groups"] * pack["cell_charge_V"]
+    buses = (pack["bench_low_bus_V"], nominal, full)
+    # Available STC bus current before BMS curtailment or traction loads.
+    pack_rows = []
+    for bus in buses:
+        watts = 73 * POWER[1] * 0.97
+        branch = watts / bus
+        total = 6 * branch
+        pack_rows.append([bus, round(branch, 3), round(total, 3),
+                          round(total / pack["parallel_cells_per_group"], 3)])
+    write_csv("m65a-solar-current.csv",
+              ["bus_V", "available_branch_A", "available_six_branch_A",
+               "per_cell_A_if_all_power_charges_balanced_pack"], pack_rows)
     rows = []
     for vin in (38, 45, 48):
-        for bus in (60, 72, 84):
+        for bus in buses:
             for amps in (3, 6):
                 duty, valley, peak, output = solve(vin, bus, amps)
                 rows.append([vin, bus, amps, duty, valley, peak, output, vin*amps - bus*output])
@@ -58,14 +74,14 @@ def main():
               ["pv_V", "bus_V", "input_A", "duty", "valley_A", "peak_A",
                "output_A", "modeled_conduction_loss_W"],
               [[round(v, 5) for v in row] for row in rows])
-    duty, valley, peak, _ = solve(45, 84, 6)
+    duty, valley, peak, _ = solve(45, full, 6)
     samples = []
     for step in range(201):
         t = step * PERIOD / 200
         if t < duty * PERIOD:
             current = interval(valley, 45, R_ON, t)
         else:
-            current = interval(peak, 45 - 84, R_OFF, t - duty * PERIOD)
+            current = interval(peak, 45 - full, R_OFF, t - duty * PERIOD)
         samples.append((t, current))
     pts = " ".join(f"{95+600*t/PERIOD:.2f},{240-(i-5)*77:.2f}" for t,i in samples)
     marks = [line(95, 82, 95, 240), line(95, 240, 695, 240),
@@ -74,7 +90,7 @@ def main():
              label(95, 268, "0"), label(620, 268, "6.67 µs"),
              label(265, 302, "Time within one switching cycle")]
     chart("boost-cycle.svg", "Inductor current in one modeled switching cycle",
-          "45 V input, 84 V bus, 6 A average, 100 µH, 150 kHz. Calculated steady state.", marks)
+          f"45 V input, {full:g} V bus, 6 A average, 100 µH, 150 kHz. Calculated steady state.", marks)
 
 
 if __name__ == "__main__":
