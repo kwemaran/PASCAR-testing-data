@@ -67,3 +67,5 @@ The selected pack is 20 series groups of 11 parallel INR-21700-M65A cells. Its 2
 The manufacturer lists 2.5 V/cell as the discharge endpoint. At 50 V pack voltage a 53.6 V open-circuit string can exceed the bus even at 25°C. The 60 V emulator point therefore cannot establish compatibility throughout the pack range. Confirm the lowest charge-enabled bus voltage against cold string open-circuit voltage and verify physical blocking of passive current before enabling a boost channel. Keep branches isolated if the bus is outside the qualified window.
 
 Leave charging inhibited until the pack builder confirms BMS voltage, current, temperature, and minimum charge-enabled bus settings. Enforce the lesser of the pack-approved current and live BMS charge-current limit across all six channels, accounting for any other charge source. Missing permission or limits mean zero charge authorization. The JSON nulls are unresolved design inputs. This model generates no hardware commands.
+
+[Compact PCB mechanical study and battery-disconnect screen](pcb/README.md)
