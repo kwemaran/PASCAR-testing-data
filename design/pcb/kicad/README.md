@@ -1,0 +1,7 @@
+# PASCAR single-string MPPT • KiCad engineering draft
+
+Open PASCAR-MPPT.kicad_pro. The native schematic contains the LM5122 20-pin variant, MOSFET gate interfaces, current shunt, magnetic and capacitive power-stage elements, bootstrap and VCC capacitors, and PV and DC-bus voltage dividers. The board document carries the mounting geometry. This revision is for electrical review.
+
+Each voltage divider uses two 200 kΩ series resistors and a 10 kΩ lower resistor, referenced to the floating local analog ground. At 84 V the nominal ADC node is 2.049 V. At 53.6 V it is 1.307 V. The nominal Thévenin resistance is 9.76 kΩ. The 4.7 nF filter gives a 45.9 µs time constant before ADC loading. These filtered outputs are for monitoring. Specify ADC acquisition time, input clamp behavior with supply off, resistor ratings and tolerances before layout. Provide a separate fast hardware overvoltage path.
+
+The converter is incomplete. Open work includes validated power parts and land patterns, feedback and compensation, charge inhibit and branch isolation, fault-energy handling, MCU and CAN electronics, PCB placement/routing and bench tests. No fabrication release. Controller pin numbering follows the [TI 20-pin package diagram](https://www.ti.com/lit/ds/symlink/lm5122.pdf); power MOSFET pins in the draft are logical symbol numbers pending selection. BMS charge-enable polarity and approved limits remain unspecified.

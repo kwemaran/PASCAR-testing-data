@@ -1,0 +1,315 @@
+ERC report (2026-12-01T19:04:58, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(47.30 mm, 42.60 mm): Symbol U1 Pin 1 [SYNCOUT, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(47.30 mm, 47.68 mm): Symbol U1 Pin 2 [OPT, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.30 mm, 193.00 mm): Symbol R3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.30 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.30 mm, 223.00 mm): Symbol R6 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(32.00 mm, 193.00 mm): Symbol R3 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(32.00 mm, 223.00 mm): Symbol R6 [DividerR]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(42.22 mm, 68.00 mm): Label 'ENABLE_UVLO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(42.22 mm, 73.08 mm): Label 'SS'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(42.22 mm, 78.16 mm): Label 'RT'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(42.22 mm, 88.32 mm): Label 'FB'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(42.22 mm, 93.40 mm): Label 'COMP'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(44.70 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(44.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 42.60 mm): Symbol U1 Pin 1 [SYNCOUT, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 52.76 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 57.84 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 62.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 68.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 73.08 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 78.16 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 83.24 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 88.32 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 93.40 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 135.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.30 mm, 135.00 mm): Symbol R2 Pin 1 [1, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(60.00 mm, 68.00 mm): Symbol U1 [LM5122 20-pin]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(60.00 mm, 135.00 mm): Symbol R2 [Link]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 42.60 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 47.68 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 52.76 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 57.84 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 62.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 68.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 73.08 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 78.16 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 83.24 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 88.32 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.70 mm, 135.00 mm): Horizontal Wire, length 5.08 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(77.78 mm, 42.60 mm): Label 'SLOPE'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(77.78 mm, 47.68 mm): Label 'MODE'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(77.78 mm, 52.76 mm): Label 'RES'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.30 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.30 mm, 193.00 mm): Symbol R4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.30 mm, 223.00 mm): Symbol R7 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(96.00 mm, 193.00 mm): Symbol R4 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(96.00 mm, 223.00 mm): Symbol R7 [DividerR]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.70 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 32.00 mm): Symbol R1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 32.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 58.46 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 58.46 mm): Symbol Q1 Pin 1 [G, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 63.54 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 90.00 mm): Symbol C1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 90.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 120.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.30 mm, 120.00 mm): Symbol C3 Pin 1 [1, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(145.00 mm, 32.00 mm): Symbol R1 [Shunt]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(145.00 mm, 61.00 mm): Symbol Q1 [NMOS]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(145.00 mm, 90.00 mm): Symbol C1 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(145.00 mm, 120.00 mm): Symbol C3 [Cap]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.30 mm, 193.00 mm): Symbol R5 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.30 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.30 mm, 223.00 mm): Symbol R8 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.70 mm, 32.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.70 mm, 58.46 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.70 mm, 90.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.70 mm, 120.00 mm): Horizontal Wire, length 5.08 mm
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(160.00 mm, 193.00 mm): Symbol R5 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(160.00 mm, 223.00 mm): Symbol R8 [DividerR]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(172.70 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(172.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(211.30 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(211.30 mm, 193.00 mm): Symbol C5 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(211.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(211.30 mm, 223.00 mm): Symbol C6 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 32.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 32.00 mm): Symbol L1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 58.46 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 58.46 mm): Symbol Q2 Pin 1 [G, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 63.54 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 90.00 mm): Symbol C2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 90.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 120.00 mm): Symbol C4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(213.30 mm, 120.00 mm): Horizontal Wire, length 5.08 mm
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(224.00 mm, 193.00 mm): Symbol C5 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(224.00 mm, 223.00 mm): Symbol C6 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(226.00 mm, 32.00 mm): Symbol L1 [Inductor]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(226.00 mm, 61.00 mm): Symbol Q2 [NMOS]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(226.00 mm, 90.00 mm): Symbol C2 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(226.00 mm, 120.00 mm): Symbol C4 [Cap]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(236.70 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(236.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.70 mm, 32.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.70 mm, 58.46 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.70 mm, 90.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.70 mm, 120.00 mm): Horizontal Wire, length 5.08 mm
+
+ ** ERC messages: 101  Errors 2  Warnings 99
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
