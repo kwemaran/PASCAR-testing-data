@@ -9,5 +9,16 @@
   "bench_low_bus_V": 60,
   "bms_charge_current_limit_A": null,
   "bms_charge_voltage_limit_V": null,
-  "bms_minimum_charge_enabled_bus_V": null
+  "bms_minimum_charge_enabled_bus_V": null,
+  "proposed_emulator_profile": {
+    "candidate_bms": "DALY Smart 20S Li-ion common-port 100 A with CAN; variant and protocol pending verification",
+    "charger_cv_target_V": 82.0,
+    "aggregate_net_charge_limit_A": 25.0,
+    "mppt_channels": 6,
+    "initial_output_limit_per_mppt_A": 4.0,
+    "kelly_regen_enabled": false,
+    "charge_permitted_on_missing_bms_data": false,
+    "charge_permitted_on_bms_inhibit": false,
+    "physical_pack_validated": false
+  }
 }
