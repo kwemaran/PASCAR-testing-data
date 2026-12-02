@@ -11,7 +11,7 @@
   "bms_charge_voltage_limit_V": null,
   "bms_minimum_charge_enabled_bus_V": null,
   "proposed_emulator_profile": {
-    "candidate_bms": "DALY Smart 20S Li-ion common-port 100 A with CAN; variant and protocol pending verification",
+    "candidate_bms": "DALY DL-R25A(IND)-L20S100ATJ, CAN build",
     "charger_cv_target_V": 82.0,
     "aggregate_net_charge_limit_A": 25.0,
     "mppt_channels": 6,
@@ -19,6 +19,10 @@
     "kelly_regen_enabled": false,
     "charge_permitted_on_missing_bms_data": false,
     "charge_permitted_on_bms_inhibit": false,
-    "physical_pack_validated": false
+    "physical_pack_validated": false,
+    "bms_documented_charge_rating_A": 50,
+    "bms_documented_discharge_rating_A": 100,
+    "bms_can_bitrate_candidate_bps": 250000,
+    "bms_can_message_map_verified": false
   }
 }

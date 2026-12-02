@@ -1,8 +1,8 @@
 ** Drc report for PASCAR-MPPT.kicad_pcb **
-** Created on 2026-12-01T19:47:37 **
+** Created on 2026-12-02T14:18:22 **
 ** Report includes: Errors, Warnings **
 
-** Found 25 DRC violations **
+** Found 29 DRC violations **
 [lib_footprint_issues]: The current configuration does not include the footprint library 'PASCAR'
     Local override; warning
     @(5.0000 mm, 5.0000 mm): Footprint <no reference designator>
@@ -78,8 +78,20 @@
 [lib_footprint_issues]: The current configuration does not include the footprint library 'PASCAR'
     Local override; warning
     @(46.0000 mm, 36.0000 mm): Footprint R11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_SO'
+    Local override; warning
+    @(66.0000 mm, 44.0000 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_JST'
+    Local override; warning
+    @(78.0000 mm, 45.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(59.0000 mm, 39.0000 mm): Footprint C7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(73.0000 mm, 39.0000 mm): Footprint C8
 
-** Found 18 unconnected pads **
+** Found 21 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(5.4500 mm, 19.4125 mm): Track [/PV_PROTECTED] on F.Cu, length 0.8309 mm
@@ -108,6 +120,14 @@
     Local override; error
     @(48.1375 mm, 30.2750 mm): Pad 9 [/AGND] of U1 on F.Cu
     @(47.5000 mm, 36.0000 mm): Track [/AGND] on F.Cu, length 4.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.9500 mm, 39.0000 mm): Pad 2 [/AGND] of C7 on F.Cu
+    @(47.5000 mm, 40.0000 mm): Track [/AGND] on F.Cu, length 7.0711 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.6750 mm, 45.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
+    @(59.9500 mm, 39.0000 mm): Pad 2 [/AGND] of C7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(53.8625 mm, 25.7250 mm): Pad 19 [/HO] of U1 on F.Cu
@@ -152,6 +172,10 @@
     Local override; error
     @(68.0800 mm, 12.0000 mm): PTH pad 3 [/SW] of Q2
     @(58.9500 mm, 25.1250 mm): Track [/SW] on F.Cu, length 1.1250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.3000 mm, 45.9050 mm): Track [/CAN_GND_ISO] on F.Cu, length 3.6699 mm
+    @(73.9500 mm, 39.0000 mm): Pad 2 [/CAN_GND_ISO] of C8 on F.Cu
 
 ** Found 0 Footprint errors **
 
