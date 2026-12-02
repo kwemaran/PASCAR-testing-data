@@ -1,13 +1,7 @@
-ERC report (2026-12-01T19:04:58, Encoding UTF8)
+ERC report (2026-12-01T19:40:56, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
-[pin_not_connected]: Pin not connected
-    ; error
-    @(47.30 mm, 42.60 mm): Symbol U1 Pin 1 [SYNCOUT, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(47.30 mm, 47.68 mm): Symbol U1 Pin 2 [OPT, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(19.30 mm, 193.00 mm): Symbol R3 Pin 1 [1, Passive, Line]
@@ -52,6 +46,9 @@ Report includes: Errors, Warnings
     @(47.30 mm, 42.60 mm): Symbol U1 Pin 1 [SYNCOUT, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(47.30 mm, 47.68 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(47.30 mm, 52.76 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
@@ -83,9 +80,15 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(47.30 mm, 135.00 mm): Symbol R2 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_SO'
+    ; warning
+    @(60.00 mm, 68.00 mm): Symbol U1 [LM5122 20-pin]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(60.00 mm, 68.00 mm): Symbol U1 [LM5122 20-pin]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(60.00 mm, 135.00 mm): Symbol R2 [Link]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(60.00 mm, 135.00 mm): Symbol R2 [Link]
@@ -182,15 +185,27 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(132.30 mm, 120.00 mm): Symbol C3 Pin 1 [1, Passive, Line]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
     ; warning
     @(145.00 mm, 32.00 mm): Symbol R1 [Shunt]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
+    @(145.00 mm, 32.00 mm): Symbol R1 [Shunt]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_THT'
+    ; warning
     @(145.00 mm, 61.00 mm): Symbol Q1 [NMOS]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
+    @(145.00 mm, 61.00 mm): Symbol Q1 [NMOS]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
     @(145.00 mm, 90.00 mm): Symbol C1 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(145.00 mm, 90.00 mm): Symbol C1 [Cap]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(145.00 mm, 120.00 mm): Symbol C3 [Cap]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(145.00 mm, 120.00 mm): Symbol C3 [Cap]
@@ -275,15 +290,27 @@ Report includes: Errors, Warnings
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(224.00 mm, 223.00 mm): Symbol C6 [Cap]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+[footprint_link_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
     ; warning
     @(226.00 mm, 32.00 mm): Symbol L1 [Inductor]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
+    @(226.00 mm, 32.00 mm): Symbol L1 [Inductor]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_THT'
+    ; warning
     @(226.00 mm, 61.00 mm): Symbol Q2 [NMOS]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
+    @(226.00 mm, 61.00 mm): Symbol Q2 [NMOS]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
     @(226.00 mm, 90.00 mm): Symbol C2 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(226.00 mm, 90.00 mm): Symbol C2 [Cap]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(226.00 mm, 120.00 mm): Symbol C4 [Cap]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(226.00 mm, 120.00 mm): Symbol C4 [Cap]
@@ -306,7 +333,7 @@ Report includes: Errors, Warnings
     ; warning
     @(238.70 mm, 120.00 mm): Horizontal Wire, length 5.08 mm
 
- ** ERC messages: 101  Errors 2  Warnings 99
+ ** ERC messages: 110  Errors 0  Warnings 110
 
  ** Ignored checks:
     - Global label only appears once in the schematic
