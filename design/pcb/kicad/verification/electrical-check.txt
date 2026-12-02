@@ -1,4 +1,4 @@
-ERC report (2026-12-01T19:40:56, Encoding UTF8)
+ERC report (2026-12-01T19:47:20, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -14,12 +14,21 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(19.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.30 mm, 253.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.30 mm, 253.00 mm): Symbol R9 Pin 1 [1, Passive, Line]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(32.00 mm, 193.00 mm): Symbol R3 [DividerR]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(32.00 mm, 223.00 mm): Symbol R6 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(32.00 mm, 253.00 mm): Symbol R9 [DividerR]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(42.22 mm, 68.00 mm): Label 'ENABLE_UVLO'
@@ -31,9 +40,6 @@ Report includes: Errors, Warnings
     @(42.22 mm, 78.16 mm): Label 'RT'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(42.22 mm, 88.32 mm): Label 'FB'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(42.22 mm, 93.40 mm): Label 'COMP'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
@@ -41,6 +47,9 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(44.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(44.70 mm, 253.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(47.30 mm, 42.60 mm): Symbol U1 Pin 1 [SYNCOUT, Passive, Line]
@@ -146,18 +155,30 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(83.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.30 mm, 253.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.30 mm, 253.00 mm): Symbol R10 Pin 1 [1, Passive, Line]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(96.00 mm, 193.00 mm): Symbol R4 [DividerR]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(96.00 mm, 223.00 mm): Symbol R7 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(96.00 mm, 253.00 mm): Symbol R10 [DividerR]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(108.70 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(108.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.70 mm, 253.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(132.30 mm, 32.00 mm): Symbol R1 Pin 1 [1, Passive, Line]
@@ -223,6 +244,12 @@ Report includes: Errors, Warnings
     @(147.30 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(147.30 mm, 253.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.30 mm, 253.00 mm): Symbol R11 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(157.70 mm, 32.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
@@ -239,12 +266,18 @@ Report includes: Errors, Warnings
 [lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
     ; warning
     @(160.00 mm, 223.00 mm): Symbol R8 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(160.00 mm, 253.00 mm): Symbol R11 [DividerR]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(172.70 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(172.70 mm, 223.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(172.70 mm, 253.00 mm): Horizontal Wire, length 5.08 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(211.30 mm, 193.00 mm): Horizontal Wire, length 5.08 mm
@@ -333,7 +366,7 @@ Report includes: Errors, Warnings
     ; warning
     @(238.70 mm, 120.00 mm): Horizontal Wire, length 5.08 mm
 
- ** ERC messages: 110  Errors 0  Warnings 110
+ ** ERC messages: 121  Errors 0  Warnings 121
 
  ** Ignored checks:
     - Global label only appears once in the schematic
