@@ -1,4 +1,4 @@
-ERC report (2026-12-02T14:17:57, Encoding UTF8)
+ERC report (2026-12-02T14:20:29, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -452,8 +452,182 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(374.70 mm, 142.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(387.30 mm, 204.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(387.30 mm, 204.00 mm): Symbol C9 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(400.00 mm, 204.00 mm): Symbol C9 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(400.00 mm, 204.00 mm): Symbol C9 [Cap]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(407.30 mm, 58.92 mm): Symbol U3 Pin 1 [OUT, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(407.30 mm, 58.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(407.30 mm, 64.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(407.30 mm, 69.08 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(407.30 mm, 240.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(407.30 mm, 240.00 mm): Symbol R13 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(412.70 mm, 204.00 mm): Horizontal Wire, length 5.08 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(420.00 mm, 64.00 mm): Symbol U3 [INA293A1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(420.00 mm, 64.00 mm): Symbol U3 [INA293A1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(420.00 mm, 240.00 mm): Symbol R13 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(420.00 mm, 240.00 mm): Symbol R13 [DividerR]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(432.70 mm, 58.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(432.70 mm, 64.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(432.70 mm, 240.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(449.30 mm, 137.84 mm): Symbol U5 Pin 1 [ADDR, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(449.30 mm, 137.84 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(449.30 mm, 148.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(449.30 mm, 153.08 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(449.30 mm, 158.16 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(452.30 mm, 204.00 mm): Symbol C10 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(452.30 mm, 204.00 mm): Horizontal Wire, length 5.08 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_SO'
+    ; warning
+    @(462.00 mm, 148.00 mm): Symbol U5 [ADS1115]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(462.00 mm, 148.00 mm): Symbol U5 [ADS1115]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(465.00 mm, 204.00 mm): Symbol C10 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(465.00 mm, 204.00 mm): Symbol C10 [Cap]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(474.70 mm, 137.84 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(474.70 mm, 142.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(474.70 mm, 148.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(474.70 mm, 153.08 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(474.70 mm, 158.16 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(477.70 mm, 204.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 58.92 mm): Symbol U4 Pin 1 [OUT, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 58.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 64.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 69.08 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 99.00 mm): Symbol R12 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 99.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 240.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(502.30 mm, 240.00 mm): Symbol R14 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(515.00 mm, 64.00 mm): Symbol U4 [INA293A1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(515.00 mm, 64.00 mm): Symbol U4 [INA293A1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(515.00 mm, 99.00 mm): Symbol R12 [Shunt]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(515.00 mm, 99.00 mm): Symbol R12 [Shunt]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(515.00 mm, 240.00 mm): Symbol R14 [DividerR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(515.00 mm, 240.00 mm): Symbol R14 [DividerR]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(517.30 mm, 204.00 mm): Symbol C11 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(517.30 mm, 204.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(527.70 mm, 58.92 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(527.70 mm, 64.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(527.70 mm, 99.00 mm): Horizontal Wire, length 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(527.70 mm, 240.00 mm): Horizontal Wire, length 5.08 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(530.00 mm, 204.00 mm): Symbol C11 [Cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PASCAR'
+    ; warning
+    @(530.00 mm, 204.00 mm): Symbol C11 [Cap]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(542.70 mm, 204.00 mm): Horizontal Wire, length 5.08 mm
 
- ** ERC messages: 150  Errors 0  Warnings 150
+ ** ERC messages: 208  Errors 0  Warnings 208
 
  ** Ignored checks:
     - Global label only appears once in the schematic
