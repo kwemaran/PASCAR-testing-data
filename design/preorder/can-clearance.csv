@@ -1,0 +1,10 @@
+finding,item_A,item_B,x_A_mm,y_A_mm
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.7226 mm),"Track [/CAN_RX] on In1.Cu, length 0.2500 mm",PTH pad 7 [/CAN_GND_ISO] of U8,109.5,93.5
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.7226 mm),PTH pad 7 [/CAN_GND_ISO] of U8,"Track [/CAN_RX] on In1.Cu, length 11.2500 mm",108.24,95.0
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.4906 mm),Via [/CAN_RX] on F.Cu - B.Cu,"Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm",120.75,93.75
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.4000 mm),PTH pad 6 [/CAN_5V_ISO] of U8,"Track [/CAN_RX] on In1.Cu, length 64.5000 mm",105.7,95.0
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.5500 mm),"Track [/CAN_TX] on B.Cu, length 0.5000 mm","Track [/CAN_5V_ISO] on B.Cu, length 10.2500 mm",120.75,91.75
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.9500 mm),"Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm",Via [/CAN_TX] on F.Cu - B.Cu,120.0,93.25
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.4500 mm),"Track [/CAN_5V_ISO] on B.Cu, length 10.2500 mm",Via [/CAN_RX] on F.Cu - B.Cu,130.5,93.0
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.4071 mm),"Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm",Via [/CAN_RX] on F.Cu - B.Cu,120.25,93.0
+Clearance violation (rule 'Exploratory CAN boundary' clearance 1.0000 mm; actual 0.4071 mm),"Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm",Via [/CAN_RX] on F.Cu - B.Cu,120.25,93.25
