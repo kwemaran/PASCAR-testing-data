@@ -1,0 +1,4 @@
+(sym_lib_table (version 7)
+(lib (name "PASCAR_Review") (type "KiCad") (uri "${KIPRJMOD}/PASCAR_Review.kicad_sym") (options "") (descr ""))
+(lib (name "PASCAR") (type "KiCad") (uri "${KIPRJMOD}/PASCAR.kicad_sym") (options "") (descr ""))
+)

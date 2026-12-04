@@ -1,0 +1,8 @@
+(footprint "1140-101K-RC" (version 20240108)(generator pcbnew)(layer "F.Cu")(attr through_hole)
+(property "Reference" "L" (at 0 -20.3)(layer "F.SilkS")(effects(font(size 1 1)(thickness .15))))
+(property "Value" "1140-101K-RC" (at 0 20.3)(layer "F.Fab")(effects(font(size 1 1)(thickness .15))))
+(fp_circle (center 0 0)(end 19.05 0)(stroke(width .2)(type default))(fill none)(layer "F.SilkS"))
+(fp_circle (center 0 0)(end 19.55 0)(stroke(width .05)(type default))(fill none)(layer "F.CrtYd"))
+(pad "1" thru_hole rect (at -14.605 0)(size 4 4)(drill 2.2)(layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 14.605 0)(size 4 4)(drill 2.2)(layers "*.Cu" "*.Mask"))
+(pad "" np_thru_hole circle (at 0 0)(size 4.5 4.5)(drill 4.5)(layers "*.Cu" "*.Mask")))

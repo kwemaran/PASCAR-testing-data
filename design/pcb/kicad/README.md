@@ -1,13 +1,15 @@
-# PASCAR single-string MPPT • KiCad engineering draft
+# PASCAR six-string MPPT — engineer review
 
-Open PASCAR-MPPT.kicad_pro. The native schematic contains the LM5122 20-pin variant, MOSFET gate interfaces, current shunt, magnetic and capacitive power-stage elements, bootstrap and VCC capacitors, and PV and DC-bus voltage dividers. The board places all 25 devices in the present schematic. Ten newly placed footprints are preliminary package choices. Routed sections include the bootstrap and bypass connections and part of the input path. The power stage and battery interface are incomplete. This revision is for electrical review.
+Open **PASCAR-MPPT.kicad_pro** with KiCad 10. The root sheet and four sibling sheets share project symbol and footprint libraries. Each board serves one 73-cell string. J3 is the string input. J4 connects to a separately protected propulsion-bus branch. Both negative pins share PGND and the vehicle harness must return exclusively through the BMS-protected P− terminal.
 
-Each voltage divider uses two 200 kΩ series resistors and a 10 kΩ lower resistor, referenced to the floating local analog ground. At 84 V the nominal ADC node is 2.049 V. At 53.6 V it is 1.307 V. The nominal Thévenin resistance is 9.76 kΩ. The 4.7 nF filter gives a 45.9 µs time constant before ADC loading. These filtered outputs are for monitoring. Specify ADC acquisition time, input clamp behavior with supply off, resistor ratings and tolerances before layout. Provide a separate fast hardware overvoltage path.
+| Review file | Contents |
+|---|---|
+| [Circuit drawing](PASCAR-MPPT-review.pdf) | Five sheets covering power conversion, housekeeping, regulation, interlocks and branch protection |
+| [Board drawing](PCB-review.svg) | Front copper, component references, pads and edge cuts |
+| [Component schedule](components.csv) | All 117 schematic references, values and assigned land patterns. Generic items still require orderable part selection. |
+| [Pin map](pin-map.csv) | Physical package pin and electrical net for each exported schematic node |
+| [Electrical rules](verification/electrical-check.txt) | KiCad schematic checks |
+| [Board rules and parity](verification/layout-check.txt) | Connectivity, layout checks and schematic parity |
+| [Engineering release record](REVIEW-STATUS.md) | Operating limits, physical design assumptions and outstanding tests |
 
-The converter is incomplete. Open work includes validated power parts and land patterns, feedback-loop compensation, charge inhibit and branch isolation, fault-energy handling, MCU and CAN electronics, PCB placement/routing and bench tests. No fabrication release. Controller pin numbering follows the [TI 20-pin package diagram](https://www.ti.com/lit/ds/symlink/lm5122.pdf); power MOSFET pins in the draft are logical symbol numbers pending selection. BMS charge-enable polarity and approved limits remain unspecified.
-
-R9 and R10 (101 kΩ each) and R11 (3.00 kΩ) form the analog output-voltage feedback divider. All three require 0.1% tolerance. The nominal target is 82.0 V. The LM5122 FB reference limits and initial resistor tolerances alone imply 81.02–82.98 V before drift, bias, layout error and transient overshoot. This divider senses the internal bus. The independent shutdown, charge-current control and PV tracking loop remain pending.
-
-The DALY DL-R25A(IND)-L20S100ATJ approval sheet lists 20S lithium ion, common port, 50 A charge and 100 A discharge. Section 4 selects CAN and section 5.2 specifies the default DALY bus rate. Confirm the delivered firmware and harness. J1 is the PASCAR connector (1 CAN_H, 2 CAN_L, 3 isolated CAN reference), not a pin-for-pin DALY cable. U2 is an ISO1042DWVR. Design work remains on independent isolated power, MCU, protection, bus termination and validation. A charge MOS status bit alone cannot authorize charging.
-
-[DALY model specification](https://5.imimg.com/data5/SELLER/Doc/2023/6/318737938/AI/DJ/ZA/24089924/nmc-20s-100a-smart-bms-can-bt-with-4ntc-buzzer-ais156-standard-daly.pdf) · [TI transceiver datasheet](https://www.ti.com/lit/ds/symlink/iso1042.pdf)
+The board measures 150 × 103 mm. The larger outline accommodates the 38.1 mm choke, two clip fuses and the four TO-220 devices. The four copper layers carry routed traces. Check the board revision alongside the verification record when reviewing it in KiCanvas.

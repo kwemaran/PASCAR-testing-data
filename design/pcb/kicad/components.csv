@@ -1,0 +1,118 @@
+Reference,Value or MPN,Footprint,Sheet
+C1,1u 100V X7R,Capacitor_SMD:C_2220_5750Metric,/
+C2,1u 100V X7R,Capacitor_SMD:C_2220_5750Metric,/
+C3,470 nF 25 V,Capacitor_SMD:C_0805_2012Metric,/
+C4,4.7 uF 25 V,Capacitor_SMD:C_0805_2012Metric,/
+C5,4.7 nF,Capacitor_SMD:C_1206_3216Metric,/
+C6,4.7 nF,Capacitor_SMD:C_1206_3216Metric,/
+C7,100 nF,Capacitor_SMD:C_0805_2012Metric,/
+C8,100 nF,Capacitor_SMD:C_0805_2012Metric,/
+C9,100 nF,Capacitor_SMD:C_0805_2012Metric,/
+C10,100 nF,Capacitor_SMD:C_0805_2012Metric,/
+C11,100 nF,Capacitor_SMD:C_0805_2012Metric,/
+J1,CAN harness,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,/
+L1,1140-101K-RC 100 uH,PASCAR:1140-101K-RC,/
+Q1,IRFB4115PBF,Package_TO_SOT_THT:TO-220-3_Vertical,/
+Q2,IRFB4115PBF,Package_TO_SOT_THT:TO-220-3_Vertical,/
+R1,8 mOhm 1% Kelvin,Resistor_SMD:R_2512_6332Metric,/
+R2,0R Kelvin sense,Resistor_SMD:R_0805_2012Metric,/
+R3,200k,Resistor_SMD:R_1206_3216Metric,/
+R4,200k,Resistor_SMD:R_1206_3216Metric,/
+R5,10k,Resistor_SMD:R_1206_3216Metric,/
+R6,200k,Resistor_SMD:R_1206_3216Metric,/
+R7,200k,Resistor_SMD:R_1206_3216Metric,/
+R8,10k,Resistor_SMD:R_1206_3216Metric,/
+R9,101k 0.1%,Resistor_SMD:R_1206_3216Metric,/
+R10,101k 0.1%,Resistor_SMD:R_1206_3216Metric,/
+R11,3k 0.1%,Resistor_SMD:R_1206_3216Metric,/
+R12,10 mOhm 1 W,Resistor_SMD:R_2512_6332Metric,/
+R13,4.7k,Resistor_SMD:R_0805_2012Metric,/
+R14,4.7k,Resistor_SMD:R_0805_2012Metric,/
+U1,LM5122 20-pin,Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP2.74x3.86mm,/
+U2,ISO1042DWVR,Package_SO:SOIC-8_7.5x5.85mm_P1.27mm,/
+U3,INA293A1DBVR,Package_TO_SOT_SMD:SOT-23-5,/
+U4,INA293A1DBVR,Package_TO_SOT_SMD:SOT-23-5,/
+U5,ADS1115IDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,/
+C12,1u 100V,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C13,10u 25V,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C14,10u 10V,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C15,1u 10V,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C16,100n VDD1,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C17,100n VDD17,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C18,1u VDDA,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C19,100n VDDA,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+C20,100n,Capacitor_SMD:C_0805_2012Metric,/Housekeeping/
+J2,Isolated probe only,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,/Housekeeping/
+R15,10k,Resistor_SMD:R_0805_2012Metric,/Housekeeping/
+R16,10k,Resistor_SMD:R_0805_2012Metric,/Housekeeping/
+R17,10k,Resistor_SMD:R_0805_2012Metric,/Housekeeping/
+TH1,NCP18XH103F03RB,Resistor_SMD:R_0603_1608Metric,/Housekeeping/
+U6,R-78HB12-0.5,Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT,/Housekeeping/
+U7,R-78E3.3-0.5,Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT,/Housekeeping/
+U8,NCS1S1205SC,Converter_DCDC:Converter_DCDC_Murata_NCS1SxxxxSC_THT,/Housekeeping/
+U9,STM32G431KBT6,Package_QFP:LQFP-32_7x7mm_P0.8mm,/Housekeeping/
+C21,100n provisional,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C22,100n provisional,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C23,100n,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C24,470n,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C25,22n initial,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C26,220p initial,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C27,100n,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C37,EEU-FR2A101 100u 100V,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,/Regulation/
+C38,EEU-FR2A101 100u 100V,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,/Regulation/
+D1,BAT54WS-7-F,Diode_SMD:D_SOD-323,/Regulation/
+D2,BAT54WS-7-F,Diode_SMD:D_SOD-323,/Regulation/
+D8,ES1D-E3/61T,Diode_SMD:D_SMA,/Regulation/
+R18,10k,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R19,10k,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R20,33.2k 0.1%,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R21,10k 0.1%,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R22,60.4k,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R23,0R,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R24,0R star,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R25,39k initial,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R43,115k initial,Resistor_SMD:R_0805_2012Metric,/Regulation/
+U10,TLV9002IDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,/Regulation/
+C28,100n 25V,Capacitor_SMD:C_0805_2012Metric,/Interlocks/
+C29,1u,Capacitor_SMD:C_0805_2012Metric,/Interlocks/
+C30,100n U12,Capacitor_SMD:C_0805_2012Metric,/Interlocks/
+C31,100n U13,Capacitor_SMD:C_0805_2012Metric,/Interlocks/
+C32,100n U14,Capacitor_SMD:C_0805_2012Metric,/Interlocks/
+C33,100n U15,Capacitor_SMD:C_0805_2012Metric,/Interlocks/
+D3,BAT54WS-7-F,Diode_SMD:D_SOD-323,/Interlocks/
+D4,BAT54WS-7-F,Diode_SMD:D_SOD-323,/Interlocks/
+D5,BAT54WS-7-F,Diode_SMD:D_SOD-323,/Interlocks/
+D6,BAT54WS-7-F,Diode_SMD:D_SOD-323,/Interlocks/
+R26,161k 0.05%,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R27,161k 0.05%,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R28,10k 0.05%,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R29,161k 0.05%,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R30,161k 0.05%,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R31,10k 0.05%,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R32,10k,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R33,10k,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+R34,10k,Resistor_SMD:R_0805_2012Metric,/Interlocks/
+U11,REF5025AID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,/Interlocks/
+U12,TLV3201AIDBVR,Package_TO_SOT_SMD:SOT-23-5,/Interlocks/
+U13,TLV3201AIDBVR,Package_TO_SOT_SMD:SOT-23-5,/Interlocks/
+U14,TPS3823-33DBVR,Package_TO_SOT_SMD:SOT-23-5,/Interlocks/
+U15,SN74LVC1G74DCUR,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,/Interlocks/
+C34,470n 25V,Capacitor_SMD:C_0805_2012Metric,/Branch/
+C35,1u 25V,Capacitor_SMD:C_0805_2012Metric,/Branch/
+C36,4.7n,Capacitor_SMD:C_0805_2012Metric,/Branch/
+D7,S5D-E3/57T,Diode_SMD:D_SMC,/Branch/
+F1,PV branch fuse,Fuse:Fuseholder_Clip-6.3x32mm_Littelfuse_102071_Inline_P34.70x7.60mm_D2.00mm_Horizontal,/Branch/
+F2,DC branch fuse,Fuse:Fuseholder_Clip-6.3x32mm_Littelfuse_102071_Inline_P34.70x7.60mm_D2.00mm_Horizontal,/Branch/
+J3,PV string,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",/Branch/
+J4,Fused propulsion bus,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",/Branch/
+Q3,IRFB4115PBF,Package_TO_SOT_THT:TO-220-3_Vertical,/Branch/
+Q4,IRFB4115PBF,Package_TO_SOT_THT:TO-220-3_Vertical,/Branch/
+R35,10R,Resistor_SMD:R_0805_2012Metric,/Branch/
+R36,2.2R,Resistor_SMD:R_0805_2012Metric,/Branch/
+R37,100k,Resistor_SMD:R_0805_2012Metric,/Branch/
+R38,10k,Resistor_SMD:R_0805_2012Metric,/Branch/
+R39,20k,Resistor_SMD:R_0805_2012Metric,/Branch/
+R40,200k,Resistor_SMD:R_0805_2012Metric,/Branch/
+R41,200k,Resistor_SMD:R_0805_2012Metric,/Branch/
+R42,10k,Resistor_SMD:R_0805_2012Metric,/Branch/
+U16,LTC7001EMSE#PBF,Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm,/Branch/

@@ -1,0 +1,1 @@
+(fp_lib_table (version 7)(lib (name "PASCAR")(type "KiCad")(uri "${KIPRJMOD}/PASCAR.pretty")(options "")(descr "PASCAR project footprints")))
