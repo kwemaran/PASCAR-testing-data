@@ -17,3 +17,13 @@ kicad-cli pcb export drill -o "$o/REVIEW-ONLY/" "$p.kicad_pcb"
 kicad-cli pcb export pos --format csv --units mm -o "$o/REVIEW-ONLY/placement.csv" "$p.kicad_pcb"
 cp components.csv pin-map.csv "$o/"
 echo 'HOLD. Engineering geometry only. No fabrication, assembly or vehicle use.' > "$o/REVIEW-ONLY/HOLD.txt"
+# Challenge the boundary on a disposable copy. Keep it out of the release geometry.
+tmp=$(mktemp -d)
+cp -R . "$tmp/board"
+sed -i 's/min 1.0mm/min 10.0mm/' "$tmp/board/$p.kicad_dru"
+kicad-cli pcb drc -o "$o/can-positive-control.txt" "$tmp/board/$p.kicad_pcb"
+grep -m1 '10.0000 mm' "$o/can-positive-control.txt"
+cp "$p.kicad_dru" "$tmp/board/"
+echo '(rule "Exploratory 0.6mm all copper" (constraint clearance (min 0.6mm)))' >> "$tmp/board/$p.kicad_dru"
+kicad-cli pcb drc -o "$o/sensitivity.txt" "$tmp/board/$p.kicad_pcb"
+grep -m3 '0.6000 mm' "$o/sensitivity.txt" || true

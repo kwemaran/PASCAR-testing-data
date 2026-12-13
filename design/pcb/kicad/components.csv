@@ -82,11 +82,11 @@ R21,10k 0.1%,Resistor_SMD:R_0805_2012Metric,/Regulation/
 R22,60.4k,Resistor_SMD:R_0805_2012Metric,/Regulation/
 R23,0R,Resistor_SMD:R_0805_2012Metric,/Regulation/
 R24,0R star,Resistor_SMD:R_0805_2012Metric,/Regulation/
-R25,39k initial,Resistor_SMD:R_0805_2012Metric,/Regulation/
+R25,100k 1%,Resistor_SMD:R_0805_2012Metric,/Regulation/
 C23,100n,Capacitor_SMD:C_0805_2012Metric,/Regulation/
 C24,470n,Capacitor_SMD:C_0805_2012Metric,/Regulation/
-C25,22n initial,Capacitor_SMD:C_0805_2012Metric,/Regulation/
-C26,220p initial,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C25,220n 5%,Capacitor_SMD:C_0805_2012Metric,/Regulation/
+C26,330p C0G,Capacitor_SMD:C_0805_2012Metric,/Regulation/
 C27,100n,Capacitor_SMD:C_0805_2012Metric,/Regulation/
 R43,115k initial,Resistor_SMD:R_0805_2012Metric,/Regulation/
 C37,EEU-FR2A101 100u 100V,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,/Regulation/

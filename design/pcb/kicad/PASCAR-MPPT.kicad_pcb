@@ -6726,7 +6726,7 @@
 				)
 			)
 		)
-		(property "Value" "22n initial"
+		(property "Value" "220n 5%"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "03e1cb46-0501-42ab-ac47-f095a1b03580")
@@ -22811,7 +22811,7 @@
 				)
 			)
 		)
-		(property "Value" "39k initial"
+		(property "Value" "100k 1%"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "d6b68687-d832-45c8-9b40-e8a5a80586eb")
@@ -37726,7 +37726,7 @@
 				)
 			)
 		)
-		(property "Value" "220p initial"
+		(property "Value" "330p C0G"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "c7a1dfa6-5d2e-4c3a-b3c6-a0caecbd75a7")
