@@ -12,3 +12,10 @@ review: check cortex-m4-object
 	/tmp/pascar-permit
 	$(CC) $(CFLAGS) ../design/preorder/grants.c tracker.c -o /tmp/pascar-grants
 	/tmp/pascar-grants
+review: link
+.PHONY: link
+link:
+	$(CC) $(CFLAGS) test_link.c tracker.c -o /tmp/pascar-live
+	/tmp/pascar-live
+	$(CC) $(CFLAGS) -DPASCAR_EMULATOR_ONLY test_link.c tracker.c -o /tmp/pascar-emu
+	/tmp/pascar-emu

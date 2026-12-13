@@ -67,6 +67,7 @@ net,layer,width_mm,total_mm,series_mOhm_if_35um_20C
 /CAN_TX,In1.Cu,0.2,49.75,122.534
 /COMP,B.Cu,0.2,38.75,95.441
 /COMP,F.Cu,0.2,3.626,8.93
+/DAMP,F.Cu,0.55,3.766,3.373
 /ENABLE_UVLO,B.Cu,0.2,4.0,9.852
 /ENABLE_UVLO,F.Cu,0.2,1.566,3.856
 /ENABLE_UVLO,In1.Cu,0.2,48.0,118.224
@@ -140,6 +141,7 @@ net,layer,width_mm,total_mm,series_mOhm_if_35um_20C
 /PGND,B.Cu,0.2,14.0,34.482
 /PGND,B.Cu,1.6,541.75,166.791
 /PGND,F.Cu,0.2,2.463,6.067
+/PGND,F.Cu,0.55,11.904,10.661
 /PGND,F.Cu,1.6,117.22,36.089
 /PGND,In1.Cu,1.6,39.0,12.007
 /PV_ADC,B.Cu,0.2,15.75,38.792
@@ -185,6 +187,7 @@ net,layer,width_mm,total_mm,series_mOhm_if_35um_20C
 /SS,F.Cu,0.2,3.438,8.467
 /SW,B.Cu,1.6,32.225,9.921
 /SW,F.Cu,0.22,1.393,3.119
+/SW,F.Cu,0.55,5.606,5.021
 /SW,In2.Cu,0.4,4.683,5.768
 /SW,In2.Cu,0.45,12.813,14.026
 /VCC,B.Cu,0.2,16.5,40.639

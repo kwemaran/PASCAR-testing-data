@@ -70,6 +70,8 @@ C10,100 nF,Capacitor_SMD:C_0805_2012Metric,/
 C11,100 nF,Capacitor_SMD:C_0805_2012Metric,/
 R13,4.7k,Resistor_SMD:R_0805_2012Metric,/
 R14,4.7k,Resistor_SMD:R_0805_2012Metric,/
+R48,6.8R pulse 1W,Resistor_SMD:R_2512_6332Metric,/
+C43,330p 200V C0G,Capacitor_SMD:C_1206_3216Metric,/
 U10,TLV9002IDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,/Regulation/
 R18,10k,Resistor_SMD:R_0805_2012Metric,/Regulation/
 C21,100n provisional,Capacitor_SMD:C_0805_2012Metric,/Regulation/
