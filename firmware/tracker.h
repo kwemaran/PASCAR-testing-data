@@ -8,7 +8,7 @@ struct observation {
     uint32_t now_ms, sample_ms, grant_ms;
     uint16_t pv_mv_div10, bus_mv_div10, pack_mv_div10;
     uint16_t pv_ma, branch_ma, allocation_ma;
-    bool samples_valid, permission, thermal_ok, local_trip;
+    bool contact_confirmed, samples_valid, permission, thermal_ok, local_trip;
 };
 struct tracker {
     enum tracker_mode mode;

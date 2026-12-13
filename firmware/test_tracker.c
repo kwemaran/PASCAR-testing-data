@@ -5,7 +5,7 @@ int main(void) {
     struct tracker s;
     tracker_reset(&s);
     struct observation o = {.pv_mv_div10=4500,.pack_mv_div10=7200,.bus_mv_div10=7200,
-        .pv_ma=5500,.samples_valid=true,.thermal_ok=true,.permission=true,.allocation_ma=4000};
+        .pv_ma=5500,.contact_confirmed=true,.samples_valid=true,.thermal_ok=true,.permission=true,.allocation_ma=4000};
     assert(tracker_step(&s,&o).arm_edge);
     assert(!tracker_step(&s,&o).arm_edge);
     o.now_ms=o.sample_ms=o.grant_ms=250;
