@@ -4964,7 +4964,7 @@
 		(descr "TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf")
 		(tags "TO-220-3 Vertical RM 2.54mm")
 		(property "Reference" "Q1"
-			(at 2.54 -4.1 0)
+			(at 2.54 3.6 0)
 			(layer "F.SilkS")
 			(uuid "5c6ad6a1-f707-43ce-901c-e61db71a640e")
 			(effects
@@ -57947,8 +57947,8 @@
 		(uuid "1cdaa8a0-3ded-4b5a-8757-97ce87023fa2")
 	)
 	(segment
-		(start 93.75 113.75)
-		(end 93.75 97.5)
+		(start 94.25 113.75)
+		(end 94.25 102)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/CAN_TX")
@@ -57972,7 +57972,7 @@
 	)
 	(segment
 		(start 110.25 113.75)
-		(end 93.75 113.75)
+		(end 94.25 113.75)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/CAN_TX")
@@ -59883,8 +59883,8 @@
 		(uuid "6b5173de-0dd8-4dbe-9c83-2d7bdc7f5960")
 	)
 	(segment
-		(start 93.5 97.75)
-		(end 93.5 96.75)
+		(start 93 97.75)
+		(end 93 96.75)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Interlocks/INT_SENSE")
@@ -59900,7 +59900,7 @@
 	)
 	(segment
 		(start 90.25 97.75)
-		(end 93.5 97.75)
+		(end 93 97.75)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Interlocks/INT_SENSE")
@@ -59963,7 +59963,7 @@
 		(uuid "f30296cc-458f-43b4-8512-4168d19568e4")
 	)
 	(segment
-		(start 93.5 96.75)
+		(start 93 96.75)
 		(end 96.25 96.75)
 		(width 0.2)
 		(layer "F.Cu")
@@ -62375,5 +62375,22 @@
 		(layer "F.Cu")
 		(net "/PGND")
 		(uuid "7572a41e-dd19-4310-b0bb-775c49b72967")
+	)
+
+	(segment
+		(start 94.25 102)
+		(end 93.75 101.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/CAN_TX")
+		(uuid "92dfe84d-2084-48d3-83df-f2ba35a5129b")
+	)
+	(segment
+		(start 93.75 101.5)
+		(end 93.75 97.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/CAN_TX")
+		(uuid "fc24d826-53c7-41a2-b256-98e6df284f46")
 	)
 )
