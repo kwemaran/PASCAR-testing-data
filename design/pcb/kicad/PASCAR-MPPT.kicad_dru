@@ -5,3 +5,6 @@
 (rule "Latch manufacturer footprint adjacent pads"
  (condition "A.memberOfFootprint('U15') && B.memberOfFootprint('U15') && A.Type == 'Pad' && B.Type == 'Pad'")
  (constraint clearance (min 0.15mm)))
+(rule "CAN domain preliminary 1mm"
+ (condition "(A.NetName == '/CAN_H' || A.NetName == '/CAN_L' || A.NetName == '/CAN_5V_ISO' || A.NetName == '/CAN_GND_ISO') != (B.NetName == '/CAN_H' || B.NetName == '/CAN_L' || B.NetName == '/CAN_5V_ISO' || B.NetName == '/CAN_GND_ISO')")
+ (constraint clearance (min 1.0mm)))

@@ -12152,7 +12152,7 @@
 				)
 			)
 		)
-		(property "Value" "33.2k 0.1%"
+		(property "Value" "35.7k 0.1%"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "13e78b4d-30b9-4b71-9ad6-6134418dd203")
@@ -14186,7 +14186,7 @@
 				)
 			)
 		)
-		(property "Value" "101k 0.1%"
+		(property "Value" "100k 0.1%"
 			(at 0 1.83 0)
 			(layer "F.Fab")
 			(uuid "d30668b1-bf01-45a1-9766-26970c42c2fe")
@@ -30532,7 +30532,7 @@
 				)
 			)
 		)
-		(property "Value" "101k 0.1%"
+		(property "Value" "100k 0.1%"
 			(at 0 1.83 0)
 			(layer "F.Fab")
 			(uuid "34f429df-b94b-46b3-8179-ee2abd43c72b")
