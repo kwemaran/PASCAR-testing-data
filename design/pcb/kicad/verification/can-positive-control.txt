@@ -1,47 +1,47 @@
 ** Drc report for PASCAR-MPPT.kicad_pcb **
-** Created on 2026-12-13T21:52:24 **
+** Created on 2026-12-13T22:07:10 **
 ** Report includes: Errors, Warnings **
 
 ** Found 165 DRC violations **
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.8156 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5750 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(120.0000 mm, 119.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm
-    @(119.0000 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 8.0000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6263 mm)
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
+    @(131.3250 mm, 115.6350 mm): Track [/CAN_L] on F.Cu, length 0.1373 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5750 mm)
     Rule: CAN domain preliminary 1mm; error
     @(131.2500 mm, 115.7500 mm): Track [/CAN_L] on F.Cu, length 10.2500 mm
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8893 mm)
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6523 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
     @(131.2500 mm, 114.2500 mm): Track [/CAN_H] on F.Cu, length 7.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8893 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6523 mm)
     Rule: CAN domain preliminary 1mm; error
     @(131.3250 mm, 114.3650 mm): Track [/CAN_H] on F.Cu, length 0.1373 mm
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6263 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(131.3250 mm, 115.6350 mm): Track [/CAN_L] on F.Cu, length 0.1373 mm
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.1154 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
     @(103.0000 mm, 107.0000 mm): Track [/Interlocks/WD_OK] on In2.Cu, length 2.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.1154 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(103.0000 mm, 109.2500 mm): Track [/Interlocks/WD_OK] on In1.Cu, length 27.2500 mm
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.9358 mm)
     Rule: CAN domain preliminary 1mm; error
     @(103.0000 mm, 109.2500 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
     @(118.0000 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 9.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1633 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(103.0000 mm, 107.0000 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6528 mm)
     Rule: CAN domain preliminary 1mm; error
     @(103.0000 mm, 109.2500 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
     @(118.0000 mm, 118.5000 mm): Track [/CAN_5V_ISO] on B.Cu, length 11.0000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.1154 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 6.8904 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(103.0000 mm, 109.2500 mm): Track [/Interlocks/WD_OK] on In1.Cu, length 27.2500 mm
+    @(103.0000 mm, 109.2500 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1633 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(103.0000 mm, 107.0000 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 6.8904 mm)
     Rule: CAN domain preliminary 1mm; error
@@ -54,10 +54,6 @@
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1633 mm)
     Rule: CAN domain preliminary 1mm; error
     @(103.0000 mm, 107.0000 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 6.8904 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(103.0000 mm, 109.2500 mm): Via [/Interlocks/WD_OK] on F.Cu - B.Cu
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1633 mm)
     Rule: CAN domain preliminary 1mm; error
@@ -75,22 +71,22 @@
     Rule: CAN domain preliminary 1mm; error
     @(110.7500 mm, 114.0000 mm): Track [/CAN_TX] on F.Cu, length 0.5000 mm
     @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6615 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(110.2500 mm, 113.7500 mm): Track [/CAN_TX] on F.Cu, length 16.0000 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 4.4107 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 114.3650 mm): Track [/CAN_TX] on F.Cu, length 0.1373 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+    @(119.2500 mm, 119.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.9788 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(110.7500 mm, 114.2500 mm): Track [/CAN_TX] on F.Cu, length 0.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 4.3000 mm)
+    @(110.2500 mm, 113.7500 mm): Track [/CAN_TX] on F.Cu, length 16.0000 mm
+    @(118.5000 mm, 118.2500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 4.0500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.7500 mm, 114.2500 mm): Track [/CAN_TX] on F.Cu, length 10.0000 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+    @(118.7500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.6388 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(110.7500 mm, 114.2500 mm): Track [/CAN_TX] on F.Cu, length 0.2500 mm
+    @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8944 mm)
     Rule: CAN domain preliminary 1mm; error
     @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
@@ -111,42 +107,42 @@
     Rule: CAN domain preliminary 1mm; error
     @(110.5000 mm, 115.0000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
     @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.6353 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.0905 mm)
     Rule: CAN domain preliminary 1mm; error
     @(110.7500 mm, 115.0000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8623 mm)
+    @(119.2500 mm, 119.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7530 mm)
     Rule: CAN domain preliminary 1mm; error
     @(109.7500 mm, 114.2500 mm): Track [/CAN_RX] on F.Cu, length 16.0000 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.8000 mm)
+    @(118.7500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.5951 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.7500 mm, 115.7500 mm): Track [/CAN_RX] on F.Cu, length 1.5000 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.8000 mm)
+    @(118.7500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.5951 mm)
     Rule: CAN domain preliminary 1mm; error
     @(119.2500 mm, 115.7500 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.9686 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(110.5000 mm, 114.7500 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.1541 mm)
+    @(118.7500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.2004 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 115.6350 mm): Track [/CAN_RX] on F.Cu, length 0.1373 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.3000 mm)
+    @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.6353 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(110.5000 mm, 114.7500 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+    @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.0500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(119.0000 mm, 115.2500 mm): Track [/CAN_RX] on F.Cu, length 8.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.5321 mm)
+    @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.7057 mm)
     Rule: CAN domain preliminary 1mm; error
     @(110.7500 mm, 115.2500 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1941 mm)
+    @(118.2500 mm, 118.2500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.3440 mm)
     Rule: CAN domain preliminary 1mm; error
     @(110.2500 mm, 114.7500 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+    @(118.2500 mm, 118.2500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.2424 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
@@ -183,26 +179,26 @@
     Rule: CAN domain preliminary 1mm; error
     @(105.5000 mm, 108.5000 mm): Track [/Interlocks/CLEAR_N] on In2.Cu, length 1.5000 mm
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.6012 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4222 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
     @(103.5000 mm, 107.5000 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 0.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.4122 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3105 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
     @(99.0000 mm, 107.7500 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 4.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5082 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4222 mm)
     Rule: CAN domain preliminary 1mm; error
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
     @(103.7500 mm, 107.5000 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 0.5000 mm
-    @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8281 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4192 mm)
     Rule: CAN domain preliminary 1mm; error
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
     @(103.7500 mm, 107.0000 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 1.2500 mm
-    @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3197 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3105 mm)
     Rule: CAN domain preliminary 1mm; error
     @(103.5000 mm, 107.7500 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 0.2500 mm
-    @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1794 mm)
     Rule: CAN domain preliminary 1mm; error
     @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
@@ -223,10 +219,10 @@
     Rule: CAN domain preliminary 1mm; error
     @(105.0000 mm, 107.0000 mm): Via [/Interlocks/CLEAR_N] on F.Cu - B.Cu
     @(105.7000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on F.Cu, length 0.0500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7281 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3192 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.0000 mm, 107.0000 mm): Via [/Interlocks/CLEAR_N] on F.Cu - B.Cu
-    @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.8248 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
@@ -247,26 +243,26 @@
     Rule: CAN domain preliminary 1mm; error
     @(106.2500 mm, 107.7500 mm): Track [/RUN_LATCH] on In2.Cu, length 9.2500 mm
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.1500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
     @(72.0000 mm, 107.7500 mm): Track [/RUN_LATCH] on In1.Cu, length 34.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.1400 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
+    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9416 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(106.2500 mm, 107.7500 mm): Via [/RUN_LATCH] on F.Cu - B.Cu
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.2500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
@@ -275,14 +271,14 @@
     Rule: CAN domain preliminary 1mm; error
     @(95.5400 mm, 117.0000 mm): Track [/AUX_12V] on F.Cu, length 0.0400 mm
     @(105.7000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on F.Cu, length 0.0500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4000 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-    @(105.5000 mm, 106.5000 mm): Track [/BRANCH_REQUEST] on In1.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6519 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
     @(72.5000 mm, 106.2500 mm): Track [/BRANCH_REQUEST] on In1.Cu, length 33.0000 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4000 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(105.5000 mm, 106.5000 mm): Track [/BRANCH_REQUEST] on In1.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4019 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
@@ -299,10 +295,10 @@
     Rule: CAN domain preliminary 1mm; error
     @(109.0000 mm, 107.0000 mm): Via [/BRANCH_REQUEST] on F.Cu - B.Cu
     @(118.0000 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 9.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8980 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.8293 mm)
     Rule: CAN domain preliminary 1mm; error
     @(109.0000 mm, 107.0000 mm): Via [/BRANCH_REQUEST] on F.Cu - B.Cu
-    @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3381 mm)
     Rule: CAN domain preliminary 1mm; error
     @(109.0000 mm, 107.0000 mm): Via [/BRANCH_REQUEST] on F.Cu - B.Cu
@@ -315,118 +311,122 @@
     Rule: CAN domain preliminary 1mm; error
     @(108.9500 mm, 107.0000 mm): Track [/BRANCH_REQUEST] on F.Cu, length 0.0500 mm
     @(118.0000 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 9.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4750 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5498 mm)
     Rule: CAN domain preliminary 1mm; error
     @(131.2500 mm, 117.0000 mm): Via [/CAN_GND_ISO] on F.Cu - B.Cu
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.5745 mm)
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.0500 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
     @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.9394 mm)
+    @(119.0000 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.4056 mm)
     Rule: CAN domain preliminary 1mm; error
     @(108.2400 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.0100 mm
-    @(117.0000 mm, 109.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 7.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.6097 mm)
+    @(110.2500 mm, 114.0000 mm): Track [/CAN_TX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.5951 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
     @(118.5000 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.5745 mm)
+    @(119.2500 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.0500 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
     @(119.2500 mm, 119.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.6950 mm)
+    @(119.2500 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.3000 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
     @(131.2500 mm, 119.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 12.0000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.6750 mm)
+    @(119.2500 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.6028 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.0000 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 9.7500 mm
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.3573 mm)
+    @(119.2500 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.5951 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.5000 mm, 118.2500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
-    @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5750 mm)
+    @(119.2500 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6498 mm)
     Rule: CAN domain preliminary 1mm; error
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
     @(131.3250 mm, 116.9050 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.1210 mm
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.2992 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.8104 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.7500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
-    @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.2992 mm)
+    @(119.2500 mm, 115.5000 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.5951 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
-    @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.4767 mm)
+    @(119.2500 mm, 115.7500 mm): Track [/CAN_RX] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.8031 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.0000 mm, 117.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.7500 mm
-    @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.3680 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(118.2500 mm, 117.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
-    @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.3680 mm)
+    @(120.6750 mm, 115.6350 mm): Track [/CAN_RX] on F.Cu, length 0.1373 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.0016 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.2500 mm, 118.2500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-    @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5750 mm)
+    @(120.6750 mm, 115.6350 mm): Track [/CAN_RX] on F.Cu, length 0.1373 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 3.0016 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(118.2500 mm, 117.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+    @(120.6750 mm, 115.6350 mm): Track [/CAN_RX] on F.Cu, length 0.1373 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6498 mm)
     Rule: CAN domain preliminary 1mm; error
     @(131.2500 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 2.0000 mm
-    @(120.6750 mm, 116.9050 mm): Pad 4 [/AGND] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8405 mm)
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.9720 mm)
     Rule: CAN domain preliminary 1mm; error
     @(107.0000 mm, 118.5000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.5000 mm
-    @(103.5000 mm, 107.5000 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 0.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.8000 mm)
+    @(109.7500 mm, 108.2500 mm): Track [/AGND] on B.Cu, length 1.7500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7499 mm)
     Rule: CAN domain preliminary 1mm; error
     @(130.5000 mm, 119.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 10.5000 mm
-    @(120.7500 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 1.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5082 mm)
+    @(119.0000 mm, 109.0000 mm): Via [/AGND] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.9720 mm)
     Rule: CAN domain preliminary 1mm; error
     @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
-    @(103.5000 mm, 107.5000 mm): Track [/Interlocks/CLEAR_N] on B.Cu, length 0.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.5500 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(120.0000 mm, 118.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 2.0000 mm
-    @(120.7500 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 1.7500 mm
+    @(109.7500 mm, 108.2500 mm): Track [/AGND] on B.Cu, length 1.7500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(130.5000 mm, 113.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 5.2500 mm
     @(120.7500 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 1.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.6028 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4500 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(120.0000 mm, 118.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 2.0000 mm
+    @(119.0000 mm, 109.0000 mm): Via [/AGND] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3000 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.0000 mm, 118.5000 mm): Track [/CAN_5V_ISO] on B.Cu, length 11.0000 mm
-    @(119.0000 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 8.0000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8778 mm)
+    @(119.0000 mm, 109.0000 mm): Track [/AGND] on B.Cu, length 1.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6011 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(130.0000 mm, 113.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 5.0000 mm
-    @(120.7500 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 1.7500 mm
+    @(120.0000 mm, 119.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm
+    @(119.0000 mm, 109.0000 mm): Track [/AGND] on B.Cu, length 1.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7778 mm)
     Rule: CAN domain preliminary 1mm; error
     @(131.2500 mm, 113.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
     @(120.7500 mm, 117.0000 mm): Via [/AGND] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8778 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(130.0000 mm, 113.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 5.0000 mm
+    @(120.7500 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 1.7500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5487 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 113.0950 mm): Pad 1 [/CAN_3V3_LOCAL] of U2 on F.Cu
     @(130.0000 mm, 108.0000 mm): Via [/CAN_5V_ISO] on F.Cu - B.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4750 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7844 mm)
     Rule: CAN domain preliminary 1mm; error
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
     @(131.2500 mm, 113.0000 mm): Via [/CAN_5V_ISO] on F.Cu - B.Cu
-    @(120.6750 mm, 113.0950 mm): Pad 1 [/CAN_3V3_LOCAL] of U2 on F.Cu
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6487 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 113.0950 mm): Pad 1 [/CAN_3V3_LOCAL] of U2 on F.Cu
     @(130.0500 mm, 108.0000 mm): Track [/CAN_5V_ISO] on F.Cu, length 0.0500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5750 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8844 mm)
     Rule: CAN domain preliminary 1mm; error
+    @(120.6750 mm, 115.6350 mm): Pad 3 [/CAN_RX] of U2 on F.Cu
     @(131.3250 mm, 113.0950 mm): Track [/CAN_5V_ISO] on F.Cu, length 0.1210 mm
-    @(120.6750 mm, 113.0950 mm): Pad 1 [/CAN_3V3_LOCAL] of U2 on F.Cu
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.7443 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 4.5170 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on F.Cu, length 0.0500 mm
-    @(117.0000 mm, 109.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 7.2500 mm
+    @(110.2500 mm, 114.5000 mm): Track [/CAN_RX] on F.Cu, length 0.5000 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7058 mm)
     Rule: CAN domain preliminary 1mm; error
     @(117.0000 mm, 109.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 7.2500 mm
@@ -435,25 +435,25 @@
     Rule: CAN domain preliminary 1mm; error
     @(117.0000 mm, 113.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 4.0000 mm
     @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6971 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1630 mm)
     Rule: CAN domain preliminary 1mm; error
     @(117.0500 mm, 109.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 0.0500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+    @(118.5000 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 5.6318 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 113.0950 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 0.1210 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+    @(119.2500 mm, 119.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.8000 mm)
     Rule: CAN domain preliminary 1mm; error
     @(109.7500 mm, 109.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 11.2500 mm
     @(118.0000 mm, 117.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 9.7500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 5.5500 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 4.5500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.7500 mm, 113.0000 mm): Track [/CAN_3V3_LOCAL] on F.Cu, length 3.7500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.5559 mm)
+    @(118.2500 mm, 118.2500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.7816 mm)
     Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
     @(109.7500 mm, 108.2500 mm): Track [/AGND] on B.Cu, length 1.7500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8031 mm)
     Rule: CAN domain preliminary 1mm; error
@@ -475,26 +475,26 @@
     Rule: CAN domain preliminary 1mm; error
     @(117.7500 mm, 109.0000 mm): Track [/AGND] on B.Cu, length 0.5000 mm
     @(120.0000 mm, 118.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 2.0000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.9720 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 7.7816 mm)
     Rule: CAN domain preliminary 1mm; error
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
     @(117.5000 mm, 108.2500 mm): Track [/AGND] on B.Cu, length 7.7500 mm
-    @(107.0000 mm, 117.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 1.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.8499 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(119.0000 mm, 109.0000 mm): Track [/AGND] on B.Cu, length 1.2500 mm
-    @(130.5000 mm, 119.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 10.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6772 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(109.5000 mm, 106.2500 mm): Track [/AGND] on B.Cu, length 0.5000 mm
-    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
+    @(120.0000 mm, 118.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 2.0000 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6772 mm)
     Rule: CAN domain preliminary 1mm; error
     @(109.0000 mm, 106.2500 mm): Track [/AGND] on B.Cu, length 7.2500 mm
     @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.0361 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.6772 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(109.5000 mm, 106.2500 mm): Track [/AGND] on B.Cu, length 0.5000 mm
+    @(108.2400 mm, 117.0000 mm): PTH pad 7 [/CAN_GND_ISO] of U8
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 1.5500 mm)
     Rule: CAN domain preliminary 1mm; error
     @(119.0000 mm, 117.0000 mm): Track [/AGND] on B.Cu, length 8.0000 mm
-    @(130.5000 mm, 119.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 10.5000 mm
+    @(120.0000 mm, 118.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 2.0000 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.4764 mm)
     Rule: CAN domain preliminary 1mm; error
     @(109.5000 mm, 106.5000 mm): Track [/AGND] on B.Cu, length 0.2500 mm
@@ -503,22 +503,22 @@
     Rule: CAN domain preliminary 1mm; error
     @(119.0000 mm, 109.0000 mm): Via [/AGND] on F.Cu - B.Cu
     @(118.0000 mm, 118.7500 mm): Track [/CAN_5V_ISO] on B.Cu, length 0.2500 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.0049 mm)
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.2000 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.7500 mm, 117.0000 mm): Via [/AGND] on F.Cu - B.Cu
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.7778 mm)
+    @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.8325 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.7500 mm, 117.0000 mm): Via [/AGND] on F.Cu - B.Cu
-    @(130.0000 mm, 113.0000 mm): Track [/CAN_5V_ISO] on B.Cu, length 5.0000 mm
+    @(118.0000 mm, 118.5000 mm): Track [/CAN_5V_ISO] on B.Cu, length 11.0000 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 2.1049 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 116.9050 mm): Track [/AGND] on F.Cu, length 0.1210 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5500 mm)
+    @(119.2500 mm, 119.0000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.3021 mm)
     Rule: CAN domain preliminary 1mm; error
     @(118.9500 mm, 109.0000 mm): Track [/AGND] on F.Cu, length 0.0500 mm
-    @(119.2500 mm, 118.7500 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.5000 mm
+    @(118.7500 mm, 118.5000 mm): Track [/CAN_GND_ISO] on F.Cu, length 0.2500 mm
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.5001 mm)
     Rule: CAN domain preliminary 1mm; error
     @(120.6750 mm, 113.0950 mm): Pad 1 [/CAN_3V3_LOCAL] of U2 on F.Cu
@@ -607,14 +607,14 @@
     Rule: CAN domain preliminary 1mm; error
     @(95.5400 mm, 117.0000 mm): PTH pad 2 [/AUX_12V] of U8
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1065 mm)
-    Rule: CAN domain preliminary 1mm; error
-    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
-    @(102.9500 mm, 107.0000 mm): Pad 1 [/Interlocks/WD_OK] of D5 on F.Cu
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 8.7860 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
     @(105.0500 mm, 107.0000 mm): Pad 2 [/Interlocks/CLEAR_N] of D5 on F.Cu
+[clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 9.1065 mm)
+    Rule: CAN domain preliminary 1mm; error
+    @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8
+    @(102.9500 mm, 107.0000 mm): Pad 1 [/Interlocks/WD_OK] of D5 on F.Cu
 [clearance]: Clearance violation (rule 'CAN domain preliminary 1mm' clearance 10.0000 mm; actual 5.8800 mm)
     Rule: CAN domain preliminary 1mm; error
     @(105.7000 mm, 117.0000 mm): PTH pad 6 [/CAN_5V_ISO] of U8

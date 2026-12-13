@@ -9,8 +9,13 @@ void tracker_reset(struct tracker *s) {
 }
 struct command tracker_step(struct tracker *s, const struct observation *o) {
     struct command cmd = {0};
-    if (o->local_trip || (o->samples_valid &&
-        (o->branch_ma > 4000 || o->pack_mv_div10 >= 8240 || o->bus_mv_div10 >= 8240)))
+    /* A severe input failure while armed requires an explicit supervised reset.
+       Off-state bus is allowed below battery but must follow the PV diode path. */
+    bool invalid = !o->thermal_ok || !o->samples_valid || !o->contact_confirmed ||
+        o->now_ms-o->sample_ms>75 || o->now_ms-o->grant_ms>100;
+    if (o->local_trip || (s->mode != INHIBITED && invalid) || (o->samples_valid &&
+        (o->pv_ma > 8000 || o->bus_mv_div10 + 500 < o->pv_mv_div10 ||
+         o->branch_ma > 4000 || o->pack_mv_div10 >= 8240 || o->bus_mv_div10 >= 8240)))
         s->fault_latched = true;
     if (s->fault_latched) { s->mode = FAULT; return cmd; }
 

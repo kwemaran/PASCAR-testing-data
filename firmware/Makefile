@@ -19,3 +19,8 @@ link:
 	/tmp/pascar-live
 	$(CC) $(CFLAGS) -DPASCAR_EMULATOR_ONLY test_link.c tracker.c -o /tmp/pascar-emu
 	/tmp/pascar-emu
+review: faults
+.PHONY: faults
+faults:
+	$(CC) $(CFLAGS) test_faults.c tracker.c -o /tmp/pascar-faults
+	/tmp/pascar-faults
