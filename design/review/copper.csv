@@ -75,8 +75,8 @@ net,layer,width_mm,total_mm,series_mOhm_if_35um_20C
 /FB,In1.Cu,0.2,25.7,63.298
 /FB_MID,F.Cu,0.2,0.075,0.185
 /FB_MID,In1.Cu,0.2,3.0,7.389
-/HO,F.Cu,0.22,1.388,3.107
-/HO,In1.Cu,0.35,14.167,19.939
+/HO,F.Cu,0.22,3.388,7.585
+/HO,In1.Cu,0.35,16.167,22.754
 /Housekeeping/BOOT0,F.Cu,0.2,3.913,9.636
 /Housekeeping/BOOT0,In1.Cu,0.2,16.75,41.255
 /Housekeeping/BOOT0,In2.Cu,0.2,14.25,35.098
@@ -185,7 +185,7 @@ net,layer,width_mm,total_mm,series_mOhm_if_35um_20C
 /SS,F.Cu,0.2,3.438,8.467
 /SW,B.Cu,1.6,32.225,9.921
 /SW,F.Cu,0.22,1.393,3.119
-/SW,F.Cu,0.25,5.123,10.094
+/SW,In2.Cu,0.4,4.683,5.768
 /SW,In2.Cu,0.45,12.813,14.026
 /VCC,B.Cu,0.2,16.5,40.639
 /VCC,F.Cu,0.2,3.438,8.467
