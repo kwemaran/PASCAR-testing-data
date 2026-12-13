@@ -1,0 +1,22 @@
+name: MPPT draft checks
+on:
+  push:
+    branches: [review/mppt-draft]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          sudo add-apt-repository -y ppa:kicad/kicad-10.0-releases
+          sudo apt-get install -y --no-install-recommends kicad kicad-symbols kicad-footprints
+          bash design/review/check.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engineering-review-only
+          path: design/review/checks
