@@ -1,15 +1,8 @@
-# PASCAR six-string MPPT — engineer review
+# PASCAR MPPT • review only
+**Do not fabricate or energize.** Open PASCAR-MPPT.kicad_pro in KiCad 10 with the project and standard libraries. See the [engineering record](../../review/README.md) for revised operating limits and open risks.
 
-Open **PASCAR-MPPT.kicad_pro** with KiCad 10. The root sheet and four sibling sheets share project symbol and footprint libraries. Each board serves one 73-cell string. J3 is the string input. J4 connects to a separately protected propulsion-bus branch. Both negative pins share PGND and the vehicle harness must return exclusively through the BMS-protected P− terminal.
+- [Schematic PDF](PASCAR-MPPT-review.pdf) and [PCB layers](PCB-review.pdf)
+- [127-component schedule](components.csv) and [pin map](pin-map.csv)
+- [Verification reports](verification) and [draft manufacturing geometry](../../review/REVIEW-ONLY)
 
-| Review file | Contents |
-|---|---|
-| [Circuit drawing](PASCAR-MPPT-review.pdf) | Five sheets covering power conversion, housekeeping, regulation, interlocks and branch protection |
-| [Board drawing](PCB-review.svg) | Front copper, component references, pads and edge cuts |
-| [Component schedule](components.csv) | All 117 schematic references, values and assigned land patterns. Generic items still require orderable part selection. |
-| [Pin map](pin-map.csv) | Physical package pin and electrical net for each exported schematic node |
-| [Electrical rules](verification/electrical-check.txt) | KiCad schematic checks |
-| [Board rules and parity](verification/layout-check.txt) | Connectivity, layout checks and schematic parity |
-| [Engineering release record](REVIEW-STATUS.md) | Operating limits, physical design assumptions and outstanding tests |
-
-The board measures 150 × 103 mm. The larger outline accommodates the 38.1 mm choke, two clip fuses and the four TO-220 devices. The four copper layers carry routed traces. Check the board revision alongside the verification record when reviewing it in KiCanvas.
+150 × 125 mm. One 73-cell PV string per J3. J4 return must stay on the BMS protected side. J5 requires an independently qualified external permit circuit. The firmware is a host model. Physical charging is unapproved.
