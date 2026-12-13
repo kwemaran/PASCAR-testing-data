@@ -199,7 +199,7 @@ Net,Reference,Pin,Pin function
 /COMP,R25,1,
 /COMP,U1,11,COMP_11
 /DAMP,C43,1,
-/DAMP,R48,1,
+/DAMP,R48,2,
 /ENABLE_UVLO,R38,2,
 /ENABLE_UVLO,R39,1,
 /ENABLE_UVLO,U1,6,UVLO_6
@@ -355,7 +355,7 @@ Net,Reference,Pin,Pin function
 /SW,L1,2,2_2
 /SW,Q1,2,D_2
 /SW,Q2,3,S_3
-/SW,R48,2,
+/SW,R48,1,
 /SW,U1,18,SW_18
 /VCC,C4,1,1_1
 /VCC,D8,2,A_2
