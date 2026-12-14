@@ -24,3 +24,10 @@ review: faults
 faults:
 	$(CC) $(CFLAGS) test_faults.c tracker.c -o /tmp/pascar-faults
 	/tmp/pascar-faults
+review: bus_sweep
+.PHONY: bus_sweep
+bus_sweep:
+	$(CC) $(CFLAGS) test_bus_sweep.c tracker.c -o /tmp/pascar-bus-off
+	/tmp/pascar-bus-off
+	$(CC) $(CFLAGS) -DPASCAR_EMULATOR_ONLY test_bus_sweep.c tracker.c -o /tmp/pascar-bus-emu
+	/tmp/pascar-bus-emu
